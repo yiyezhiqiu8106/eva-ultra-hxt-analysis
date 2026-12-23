@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1240" viewBox="0 0 1700 1240" role="img" aria-label="Eva Ultra：追赶＋超越目标技术架构">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9aabc0"/></marker><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#19324a" flood-opacity="0.10"/></filter></defs>
+<rect width="1700" height="1240" fill="#f7f9fc"/>
+<text x="50" y="48" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#16283d" text-anchor="start">Eva Ultra：追赶＋超越目标技术架构</text>
+<text x="50" y="82" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#5b6b7d" text-anchor="start">蓝色＝追赶竞品所需共性底座｜金色＝必须实测证明的差异化责任层｜红色＝不可被模型绕过的确定性控制</text>
+<rect x="50" y="120" width="1600" height="85" rx="16" fill="#e8f7f7" stroke="#087f8c" stroke-width="2"  filter="url(#shadow)"/>
+<text x="850.0" y="154" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#087f8c" text-anchor="middle">人、车与任务入口</text>
+<text x="850.0" y="186" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="850.0" dy="0">车内多音区／多屏／摄像头｜手机／手表｜桌面／家庭｜车辆与环境事件｜定时／外部触发器</tspan></text>
+<rect x="50" y="255" width="470" height="260" rx="16" fill="#e8f7f7" stroke="#087f8c" stroke-width="2"  filter="url(#shadow)"/>
+<text x="70" y="289" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#087f8c" text-anchor="start">① 实时交互快循环（H）</text>
+<text x="70" y="321" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="70" dy="0">端侧语音／视觉感知与最小化处理</tspan><tspan x="70" dy="25">多音区、身份线索、附和／打断、改口</tspan><tspan x="70" dy="25">实时回复与离线基础服务</tspan><tspan x="70" dy="25">只表达理解／进度，不自行宣告任务完成</tspan><tspan x="70" dy="25">部署：8797 为主，可用算力按实测扩展</tspan></text>
+<rect x="615" y="255" width="470" height="260" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  filter="url(#shadow)"/>
+<text x="635" y="289" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#1e6fa8" text-anchor="start">② 时空上下文与关系状态</text>
+<text x="635" y="321" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="635" dy="0">个人／家庭共享／车辆／设备分域状态</tspan><tspan x="635" dy="25">entity＋source＋timestamp＋TTL＋version</tspan><tspan x="635" dy="25">当前会话、长期授权记忆、拒绝与频控</tspan><tspan x="635" dy="25">外部手动变化实时修正，旧上下文自动失效</tspan><tspan x="635" dy="25">模型只能读写授权视图，不拥有真值</tspan></text>
+<rect x="1180" y="255" width="470" height="260" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  filter="url(#shadow)"/>
+<text x="1200" y="289" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#1e6fa8" text-anchor="start">③ 目标编排慢循环（T）</text>
+<text x="1200" y="321" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="1200" dy="0">目标合同、复杂推理、计划与重排</tspan><tspan x="1200" dy="25">Skills／多 Agent 协同与长任务调度</tspan><tspan x="1200" dy="25">跨天、跨端、等待事件与通知</tspan><tspan x="1200" dy="25">云端通用 Agent／可选 Thor 深度推理</tspan><tspan x="1200" dy="25">改口生成新 plan_version，不覆盖历史</tspan></text>
+<rect x="50" y="570" width="1600" height="105" rx="16" fill="#fff0ed" stroke="#a33c3c" stroke-width="2"  filter="url(#shadow)"/>
+<text x="850.0" y="604" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a33c3c" text-anchor="middle">④ 确定性信任控制平面（模型不可绕过）</text>
+<text x="850.0" y="636" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="850.0" dy="0">身份／座位／角色／权限｜风险分级与人工审批｜隐私开关与记忆删除｜跨端权限不放大｜安全互斥与限次策略</tspan></text>
+<rect x="50" y="735" width="370" height="230" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  filter="url(#shadow)"/>
+<text x="70" y="769" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a86600" text-anchor="start">⑤ 持久任务责任账本</text>
+<text x="70" y="801" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="70" dy="0">task_id／goal_version／plan_version</tspan><tspan x="70" dy="25">constraints／authorization／expires_at</tspan><tspan x="70" dy="25">子任务／依赖／副作用／幂等键</tspan><tspan x="70" dy="25">触发器／取消令牌／补偿／关闭</tspan><tspan x="70" dy="25">跨端复制同一任务，不复制口头摘要</tspan></text>
+<rect x="455" y="735" width="370" height="230" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  filter="url(#shadow)"/>
+<text x="475" y="769" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#1e6fa8" text-anchor="start">⑥ 车辆能力网关</text>
+<text x="475" y="801" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="475" dy="0">类型化 SOA／白名单原子能力</tspan><tspan x="475" dy="25">参数校验、权限与安全互斥</tspan><tspan x="475" dy="25">每子任务独立提交与状态</tspan><tspan x="475" dy="25">车辆诊断／设备状态独立回读</tspan><tspan x="475" dy="25">大模型不得直写底层车控</tspan></text>
+<rect x="860" y="735" width="370" height="230" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  filter="url(#shadow)"/>
+<text x="880" y="769" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#1e6fa8" text-anchor="start">⑦ 数字执行与连接器</text>
+<text x="880" y="801" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="880" dy="0">MCP／API／OAuth／凭据代理</tspan><tspan x="880" dy="25">沙箱云电脑／受控浏览器后备</tspan><tspan x="880" dy="25">订单／日历／文档／商户工具</tspan><tspan x="880" dy="25">提交未知先查原状态，禁止盲重试</tspan><tspan x="880" dy="25">可逆优先；补偿有权限与边界</tspan></text>
+<rect x="1265" y="735" width="385" height="230" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  filter="url(#shadow)"/>
+<text x="1285" y="769" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a86600" text-anchor="start">⑧ 独立结果验证器</text>
+<text x="1285" y="801" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="1285" dy="0">按完成条件生成只读核验计划</tspan><tspan x="1285" dy="25">走不同通道／只读凭据查询真值</tspan><tspan x="1285" dy="25">区分完成／部分／未知／失败</tspan><tspan x="1285" dy="25">验证结果驱动话术、通知与关闭</tspan><tspan x="1285" dy="25">模型自我报告不能替代回读</tspan></text>
+<rect x="50" y="1030" width="1600" height="95" rx="16" fill="#edf7f0" stroke="#2f7257" stroke-width="2"  filter="url(#shadow)"/>
+<text x="850.0" y="1064" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#2f7257" text-anchor="middle">权威状态与证据底座</text>
+<text x="850.0" y="1096" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="850.0" dy="0">车辆诊断与执行器状态｜商户订单／支付／日历／文档／文件｜跨端通知回执｜全链路 trace／审计／可重放证据</tspan></text>
+<line x1="850" y1="205" x2="265" y2="255" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="487.5" y="208.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="557.5" y="224.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">实时输入</text>
+<line x1="850" y1="205" x2="1415" y2="255" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="1062.5" y="208.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1132.5" y="224.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">委托／触发</text>
+<line x1="520" y1="385" x2="615" y2="385" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="497.5" y="363.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="567.5" y="379.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">上下文快照</text>
+<line x1="1180" y1="385" x2="1085" y2="385" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="1062.5" y="363.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1132.5" y="379.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">目标版本</text>
+<line x1="265" y1="515" x2="265" y2="570" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="195.0" y="520.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="265.0" y="536.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">不得直控</text>
+<line x1="1415" y1="515" x2="1415" y2="570" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="1345.0" y="520.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1415.0" y="536.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">先过策略</text>
+<line x1="850" y1="515" x2="850" y2="570" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="780.0" y="520.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="850.0" y="536.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">状态依据</text>
+<line x1="420" y1="675" x2="235" y2="735" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="257.5" y="683.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="327.5" y="699.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">持久委托</text>
+<line x1="235" y1="735" x2="235" y2="700" stroke="#9aabc0" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="165.0" y="695.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="235.0" y="711.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">任务请求</text>
+<line x1="420" y1="850" x2="455" y2="850" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="367.5" y="828.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="437.5" y="844.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">车控子任务</text>
+<path d="M235 965 V997 H1045 V965" fill="none" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="630" y="992" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="700" y="1008" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">数字子任务</text>
+<path d="M640 965 V1012 H1455 V965" fill="none" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="1090" y="988" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1160" y="1004" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">车辆执行证据</text>
+<line x1="1230" y1="885" x2="1265" y2="885" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="1177.5" y="863.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1247.5" y="879.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">外部回执</text>
+<line x1="640" y1="965" x2="640" y2="1030" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="570.0" y="975.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="640.0" y="991.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">车辆真值</text>
+<line x1="1045" y1="965" x2="1045" y2="1030" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="975.0" y="975.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1045.0" y="991.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">外部真值</text>
+<line x1="1455" y1="965" x2="1455" y2="1030" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="1385.0" y="975.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1455.0" y="991.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">独立核验</text>
+<text x="50" y="1198" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#5b6b7d" text-anchor="start"><tspan x="50" dy="0">核心原则：快循环可以先行回应，慢循环负责持续推进；所有副作用先过信任控制，所有完成声明必须等独立验证。</tspan><tspan x="50" dy="23">超越不是模块命名：须由 N01–N12 与同期竞品反例证明跨端同一任务、多人不越权、拒绝不复发、异常不重复、最终可关闭。</tspan></text>
+</svg>
