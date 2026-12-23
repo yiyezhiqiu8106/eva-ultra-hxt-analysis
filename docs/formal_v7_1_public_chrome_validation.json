@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-23",
+  "url": "https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/formal-v7-1.html",
+  "engine": "本机 Google Chrome headless",
+  "before": [
+    {
+      "t": 0,
+      "ready": 4,
+      "duration": 64.161
+    },
+    {
+      "t": 0,
+      "ready": 4,
+      "duration": 102.533
+    }
+  ],
+  "after": [
+    {
+      "t": 2.756902,
+      "ready": 4,
+      "duration": 64.161,
+      "paused": false,
+      "playError": null
+    },
+    {
+      "t": 2.776993,
+      "ready": 4,
+      "duration": 102.533,
+      "paused": false,
+      "playError": null
+    }
+  ],
+  "images": [
+    {
+      "src": "assets/现状追赶_V2/03_官方_记忆习惯座位.jpg",
+      "ok": true
+    },
+    {
+      "src": "assets/现状追赶_V2/13_官方_后排分区控风.jpg",
+      "ok": true
+    },
+    {
+      "src": "assets/现状追赶_V2/Tesla官方_Grok车内办事_联络表.jpg",
+      "ok": true
+    },
+    {
+      "src": "assets/architecture/01_doubao_aiva_public_architecture.svg",
+      "ok": true
+    },
+    {
+      "src": "assets/architecture/02_tesla_grok_public_architecture.svg",
+      "ok": true
+    },
+    {
+      "src": "assets/architecture/03_eva_catchup_surpass_architecture.svg",
+      "ok": true
+    },
+    {
+      "src": "assets/architecture/04_eva_four_endpoint_deployment.svg",
+      "ok": true
+    },
+    {
+      "src": "assets/architecture/05_eva_task_responsibility_sequence.svg",
+      "ok": true
+    }
+  ],
+  "diagrams": [
+    "https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/assets/architecture/01_doubao_aiva_public_architecture.svg",
+    "https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/assets/architecture/02_tesla_grok_public_architecture.svg",
+    "https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/assets/architecture/03_eva_catchup_surpass_architecture.svg",
+    "https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/assets/architecture/04_eva_four_endpoint_deployment.svg",
+    "https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/assets/architecture/05_eva_task_responsibility_sequence.svg"
+  ],
+  "overflow": false,
+  "passed": true
+}
