@@ -1,0 +1,371 @@
+{
+  "artifact": "/Users/4310a/Desktop/HERMES沙箱工作区/01-WAM 工作/Eva_Ultra_V7_2027Q3_重构区/01_主报告与样章/Eva_Ultra_V7_1_正式规划正文_技术架构版_2027Q3_2026-12-23.md",
+  "html": "/Users/4310a/Desktop/HERMES沙箱工作区/01-WAM 工作/Eva_Ultra_V7_2027Q3_重构区/01_主报告与样章/Eva_Ultra_V7_1_正式规划正文_技术架构版_2027Q3_2026-12-23.html",
+  "date": "2026-12-23",
+  "passed": true,
+  "summary": {
+    "checks": 50,
+    "passed": 50,
+    "failed": 0,
+    "md_bytes": 56433,
+    "md_lines": 660,
+    "sha256": "36b81f254d62b1bdd11968160de8933e108739dcc167a872ef659830c3b89571"
+  },
+  "checks": [
+    {
+      "check": "0—12章完整",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "H-A 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 5
+      }
+    },
+    {
+      "check": "H-B 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "H-C 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "H-D 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "H-E 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "H-F 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "T-A 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "T-B 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 6
+      }
+    },
+    {
+      "check": "T-C 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 4
+      }
+    },
+    {
+      "check": "T-D 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 6
+      }
+    },
+    {
+      "check": "T-E 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 6
+      }
+    },
+    {
+      "check": "T-F 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 6
+      }
+    },
+    {
+      "check": "核心场景：场景一：跨天、跨端长任务",
+      "passed": true,
+      "evidence": "场景一：跨天、跨端长任务"
+    },
+    {
+      "check": "核心场景：场景二：途中变更与动态重排",
+      "passed": true,
+      "evidence": "场景二：途中变更与动态重排"
+    },
+    {
+      "check": "核心场景：场景三：多人、多音区与权限冲突",
+      "passed": true,
+      "evidence": "场景三：多人、多音区与权限冲突"
+    },
+    {
+      "check": "核心场景：场景四：主动服务、拒绝与跨端抑制",
+      "passed": true,
+      "evidence": "场景四：主动服务、拒绝与跨端抑制"
+    },
+    {
+      "check": "Q01—Q48测试包连续完整",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "N01—N12新增责任链连续完整",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "正文明确测试未执行",
+      "passed": true,
+      "evidence": "状态声明存在"
+    },
+    {
+      "check": "正文明确禁止旧分换算",
+      "passed": true,
+      "evidence": "两处口径存在"
+    },
+    {
+      "check": "正文明确竞品未知不等于不具备",
+      "passed": true,
+      "evidence": "移动靶与反例纪律存在"
+    },
+    {
+      "check": "V7.1版本与V7.0保留声明",
+      "passed": true,
+      "evidence": "版本与保留声明存在"
+    },
+    {
+      "check": "第9章12个子节完整",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "check": "架构要素：端侧持续感知层",
+      "passed": true,
+      "evidence": "端侧持续感知层"
+    },
+    {
+      "check": "架构要素：意图分配与双引擎层",
+      "passed": true,
+      "evidence": "意图分配与双引擎层"
+    },
+    {
+      "check": "架构要素：整车原子能力与 Skill 层",
+      "passed": true,
+      "evidence": "整车原子能力与 Skill 层"
+    },
+    {
+      "check": "架构要素：记忆、主动与手车流转层",
+      "passed": true,
+      "evidence": "记忆、主动与手车流转层"
+    },
+    {
+      "check": "架构要素：持久云电脑",
+      "passed": true,
+      "evidence": "持久云电脑"
+    },
+    {
+      "check": "架构要素：Connectors",
+      "passed": true,
+      "evidence": "Connectors"
+    },
+    {
+      "check": "架构要素：确定性信任控制",
+      "passed": true,
+      "evidence": "确定性信任控制"
+    },
+    {
+      "check": "架构要素：独立结果验证器",
+      "passed": true,
+      "evidence": "独立结果验证器"
+    },
+    {
+      "check": "架构要素：持久任务责任账本",
+      "passed": true,
+      "evidence": "持久任务责任账本"
+    },
+    {
+      "check": "豆包平台与车型边界",
+      "passed": true,
+      "evidence": "两条边界存在"
+    },
+    {
+      "check": "Tesla车内与云平台边界",
+      "passed": true,
+      "evidence": "车内／平台边界存在"
+    },
+    {
+      "check": "超越宣称需要同期反例",
+      "passed": true,
+      "evidence": "宣称门存在"
+    },
+    {
+      "check": "P0一票否决项存在",
+      "passed": true,
+      "evidence": "硬件、接口、回读、跨端四项"
+    },
+    {
+      "check": "正文Q引用不越界",
+      "passed": true,
+      "evidence": [
+        1,
+        3,
+        4,
+        6,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "check": "正文N引用不越界",
+      "passed": true,
+      "evidence": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "check": "正文图片与视频引用全部存在",
+      "passed": true,
+      "evidence": {
+        "reference_count": 13,
+        "missing": []
+      }
+    },
+    {
+      "check": "五张SVG架构图可解析",
+      "passed": true,
+      "evidence": {
+        "count": 5,
+        "errors": []
+      }
+    },
+    {
+      "check": "五张PNG预览图存在",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "九份证据附件真实存在",
+      "passed": true,
+      "evidence": {
+        "count": 9,
+        "missing": []
+      }
+    },
+    {
+      "check": "V7.0原文件保留",
+      "passed": true,
+      "evidence": {
+        "exists": true,
+        "bytes": 38972
+      }
+    },
+    {
+      "check": "HTML文件已生成",
+      "passed": true,
+      "evidence": {
+        "bytes": 70486
+      }
+    },
+    {
+      "check": "HTML含两段双格式视频",
+      "passed": true,
+      "evidence": {
+        "video": 2
+      }
+    },
+    {
+      "check": "HTML含三证据图＋五架构图",
+      "passed": true,
+      "evidence": {
+        "img": 8
+      }
+    },
+    {
+      "check": "五张架构图均可点击原图",
+      "passed": true,
+      "evidence": {
+        "links": 5
+      }
+    },
+    {
+      "check": "HTML含移动端与打印样式",
+      "passed": true,
+      "evidence": "响应式与打印规则存在"
+    },
+    {
+      "check": "HTML无空媒体地址",
+      "passed": true,
+      "evidence": "无空src/poster"
+    }
+  ]
+}
