@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-label="豆包／赛豆：公开能力架构解读">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9aabc0"/></marker><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#19324a" flood-opacity="0.10"/></filter></defs>
+<rect width="1600" height="1050" fill="#f7f9fc"/>
+<text x="50" y="48" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#16283d" text-anchor="start">豆包／赛豆：公开能力架构解读</text>
+<text x="50" y="82" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#5b6b7d" text-anchor="start">AIVA ME7 双擎版发布口径（2026-12-16）＋火山引擎公开方案｜不是已交付车型的内部实现拓扑</text>
+<rect x="50" y="120" width="1500" height="800" rx="22" fill="#f0f3f6" fill-opacity="0.58" stroke="#9aabc0" stroke-width="1.6" />
+<text x="68" y="150" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="19" font-weight="700" fill="#9aabc0" text-anchor="start">公开能力映射：端侧持续感知与快响应，云端复杂推理与生态扩展</text>
+<rect x="90" y="175" width="430" height="250" rx="16" fill="#e8f7f7" stroke="#087f8c" stroke-width="2"  filter="url(#shadow)"/>
+<text x="110" y="209" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#087f8c" text-anchor="start">端侧 AI 引擎</text>
+<text x="110" y="241" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="110" dy="0">语音模型：持续聆听、声纹／拒识、打断</tspan><tspan x="110" dy="25">多模态模型：持续观察、全局／局部理解</tspan><tspan x="110" dy="25">本地快思考：简单任务、弱网基础服务</tspan><tspan x="110" dy="25">声画本地处理；感知可手动关闭</tspan></text>
+<rect x="585" y="175" width="430" height="250" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  filter="url(#shadow)"/>
+<text x="800.0" y="209" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#1e6fa8" text-anchor="middle">意图拆分与端云协同</text>
+<text x="800.0" y="241" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="800.0" dy="0">一句话拆成多个意图</tspan><tspan x="800.0" dy="25">按任务复杂度与网络情况分配</tspan><tspan x="800.0" dy="25">简单任务端侧快思考</tspan><tspan x="800.0" dy="25">复杂任务云端深度推理</tspan></text>
+<rect x="1080" y="175" width="430" height="250" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  filter="url(#shadow)"/>
+<text x="1100" y="209" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#1e6fa8" text-anchor="start">云端 AI 引擎</text>
+<text x="1100" y="241" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="start"><tspan x="1100" dy="0">复杂任务深度推理</tspan><tspan x="1100" dy="25">对话推理／目标驱动／学习沉淀</tspan><tspan x="1100" dy="25">长短期记忆与主动服务</tspan><tspan x="1100" dy="25">生态技能、多智能体与跨端服务</tspan></text>
+<line x1="520" y1="300" x2="585" y2="300" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="482.5" y="278.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="552.5" y="294.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">端侧结果／意图</text>
+<line x1="1015" y1="300" x2="1080" y2="300" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="977.5" y="278.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1047.5" y="294.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">复杂目标</text>
+<line x1="1080" y1="350" x2="1015" y2="350" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="977.5" y="328.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1047.5" y="344.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">深度结果</text>
+<rect x="170" y="500" width="1260" height="160" rx="16" fill="#edf7f0" stroke="#2f7257" stroke-width="2"  filter="url(#shadow)"/>
+<text x="800.0" y="534" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#2f7257" text-anchor="middle">整车原子能力与技能执行层（公开方案）</text>
+<text x="800.0" y="566" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="800.0" dy="0">车控｜导航｜多媒体｜生态 Agent／Skill｜在安全前提下向智驾提供参考</tspan><tspan x="800.0" dy="25">架构研究关注：每个子意图都要有独立执行状态与真实结果回读；公开材料未给出完整状态机。</tspan></text>
+<line x1="800" y1="425" x2="800" y2="500" stroke="#9aabc0" stroke-width="2.2"  marker-end="url(#arrow)"/>
+<rect x="730.0" y="440.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="800.0" y="456.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">目标／技能调用</text>
+<rect x="170" y="720" width="590" height="115" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  filter="url(#shadow)"/>
+<text x="465.0" y="754" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a86600" text-anchor="middle">记忆与主动服务</text>
+<text x="465.0" y="786" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="465.0" dy="0">长短期偏好｜服务过程与反馈｜场景化主动建议</tspan></text>
+<rect x="840" y="720" width="590" height="115" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  filter="url(#shadow)"/>
+<text x="1135.0" y="754" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a86600" text-anchor="middle">手车互联与任务流转</text>
+<text x="1135.0" y="786" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="1135.0" dy="0">豆包 App｜远程控车／车况｜行程推送｜上车后续做</tspan></text>
+<line x1="590" y1="660" x2="460" y2="720" stroke="#9aabc0" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="455.0" y="668.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="525.0" y="684.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">学习／触发</text>
+<line x1="1010" y1="660" x2="1130" y2="720" stroke="#9aabc0" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="1000.0" y="668.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1070.0" y="684.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#9aabc0" text-anchor="middle">跨端入口</text>
+<text x="50" y="984" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#5b6b7d" text-anchor="start"><tspan x="50" dy="0">证据边界：1 秒响应、上千项原子能力等属于发布／方案口径，仍需量产交付车同题实测。</tspan><tspan x="50" dy="23">平台参考而非车型搭载证明：Seeduplex Realtime、Function Calling、MCP、视觉上下文管理可用于 Eva 技术选型。</tspan><tspan x="50" dy="23">Eva 应补强的研究推断：统一任务账本、确定性权限、幂等恢复、独立回读与最终关闭，不能从公开宣传反推竞品已实现。</tspan></text>
+</svg>
