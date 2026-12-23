@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1220" viewBox="0 0 1800 1220" role="img" aria-label="Eva Ultra：任务责任闭环时序">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#9aabc0"/></marker><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#19324a" flood-opacity="0.10"/></filter></defs>
+<rect width="1800" height="1220" fill="#f7f9fc"/>
+<text x="50" y="48" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="30" font-weight="700" fill="#16283d" text-anchor="start">Eva Ultra：任务责任闭环时序</text>
+<text x="50" y="82" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="16" font-weight="400" fill="#5b6b7d" text-anchor="start">同一条 trace 串起“听懂 → 立合同 → 授权 → 执行 → 独立核验 → 交付／恢复 → 关闭”</text>
+<rect x="70" y="130" width="250" height="70" rx="16" fill="#e8f7f7" stroke="#087f8c" stroke-width="2"  />
+<text x="195.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#087f8c" text-anchor="middle">用户／终端</text>
+<line x1="195.0" y1="200" x2="195.0" y2="1110" stroke="#9aabc0" stroke-width="1.4" stroke-dasharray="5 7"/>
+<rect x="355" y="130" width="250" height="70" rx="16" fill="#e8f7f7" stroke="#087f8c" stroke-width="2"  />
+<text x="480.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#087f8c" text-anchor="middle">实时交互</text>
+<line x1="480.0" y1="200" x2="480.0" y2="1110" stroke="#9aabc0" stroke-width="1.4" stroke-dasharray="5 7"/>
+<rect x="640" y="130" width="270" height="70" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  />
+<text x="775.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#a86600" text-anchor="middle">目标与任务账本</text>
+<line x1="775.0" y1="200" x2="775.0" y2="1110" stroke="#9aabc0" stroke-width="1.4" stroke-dasharray="5 7"/>
+<rect x="945" y="130" width="250" height="70" rx="16" fill="#fff0ed" stroke="#a33c3c" stroke-width="2"  />
+<text x="1070.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#a33c3c" text-anchor="middle">信任控制</text>
+<line x1="1070.0" y1="200" x2="1070.0" y2="1110" stroke="#9aabc0" stroke-width="1.4" stroke-dasharray="5 7"/>
+<rect x="1220" y="130" width="260" height="70" rx="16" fill="#eaf4fb" stroke="#1e6fa8" stroke-width="2"  />
+<text x="1350.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#1e6fa8" text-anchor="middle">执行网关</text>
+<line x1="1350.0" y1="200" x2="1350.0" y2="1110" stroke="#9aabc0" stroke-width="1.4" stroke-dasharray="5 7"/>
+<rect x="1510" y="130" width="250" height="70" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  />
+<text x="1635.0" y="164" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="18" font-weight="700" fill="#a86600" text-anchor="middle">独立验证器</text>
+<line x1="1635.0" y1="200" x2="1635.0" y2="1110" stroke="#9aabc0" stroke-width="1.4" stroke-dasharray="5 7"/>
+<line x1="250" y1="480" x2="195" y2="480" stroke="#1e6fa8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="203" cy="446" r="14" fill="#1e6fa8"/>
+<text x="203" y="451" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="222.5" y="468" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#1e6fa8" text-anchor="middle">委托＋当前上下文</text>
+<line x1="480" y1="555" x2="775" y2="555" stroke="#a86600" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="488" cy="521" r="14" fill="#a86600"/>
+<text x="488" y="526" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="627.5" y="543" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#a86600" text-anchor="middle">建立 task_id／goal_version／完成条件</text>
+<line x1="775" y1="630" x2="1070" y2="630" stroke="#a33c3c" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="783" cy="596" r="14" fill="#a33c3c"/>
+<text x="783" y="601" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="922.5" y="618" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#a33c3c" text-anchor="middle">身份／权限／风险／审批</text>
+<line x1="1070" y1="705" x2="1350" y2="705" stroke="#1e6fa8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="1078" cy="671" r="14" fill="#1e6fa8"/>
+<text x="1078" y="676" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1210.0" y="693" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#1e6fa8" text-anchor="middle">批准后的幂等执行请求</text>
+<line x1="1350" y1="780" x2="775" y2="780" stroke="#1e6fa8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="783" cy="746" r="14" fill="#1e6fa8"/>
+<text x="783" y="751" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="1062.5" y="768" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#1e6fa8" text-anchor="middle">工具回执＋submission_state</text>
+<line x1="775" y1="855" x2="1635" y2="855" stroke="#a86600" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="783" cy="821" r="14" fill="#a86600"/>
+<text x="783" y="826" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="1205.0" y="843" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#a86600" text-anchor="middle">按完成条件请求独立回读</text>
+<line x1="1635" y1="930" x2="1350" y2="930" stroke="#a86600" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="1358" cy="896" r="14" fill="#a86600"/>
+<text x="1358" y="901" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="1492.5" y="918" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#a86600" text-anchor="middle">外部真值／差异／补偿建议</text>
+<line x1="1350" y1="1005" x2="775" y2="1005" stroke="#1e6fa8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="783" cy="971" r="14" fill="#1e6fa8"/>
+<text x="783" y="976" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<text x="1062.5" y="993" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#1e6fa8" text-anchor="middle">部分／完成／失败／unknown</text>
+<line x1="775" y1="1080" x2="250" y2="1080" stroke="#2f7257" stroke-width="2.5" marker-end="url(#arrow)"/>
+<circle cx="258" cy="1046" r="14" fill="#2f7257"/>
+<text x="258" y="1051" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<text x="512.5" y="1068" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="15" font-weight="600" fill="#2f7257" text-anchor="middle">真实结果通知＋关闭／继续跟进</text>
+<rect x="85" y="335" width="250" height="105" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  />
+<text x="210.0" y="369" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a86600" text-anchor="middle">用户随时改口／取消</text>
+<text x="210.0" y="401" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="210.0" dy="0">goal_version＋1</tspan><tspan x="210.0" dy="25">撤销旧审批与触发器</tspan></text>
+<line x1="210" y1="440" x2="690" y2="500" stroke="#a86600" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="380.0" y="448.0" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="450.0" y="464.0" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#a86600" text-anchor="middle">版本失效</text>
+<rect x="1180" y="440" width="340" height="110" rx="16" fill="#fff0ed" stroke="#a33c3c" stroke-width="2"  />
+<text x="1350.0" y="474" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a33c3c" text-anchor="middle">提交超时／结果未知</text>
+<text x="1350.0" y="506" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="1350.0" dy="0">unknown_submission</tspan><tspan x="1350.0" dy="25">先查原提交；禁止直接重试</tspan></text>
+<line x1="1350" y1="550" x2="1350" y2="665" stroke="#a33c3c" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<rect x="1280.0" y="585.5" width="140" height="22" rx="8" fill="#f7f9fc"/>
+<text x="1350.0" y="601.5" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="600" fill="#a33c3c" text-anchor="middle">对账而非重做</text>
+<rect x="1430" y="625" width="320" height="105" rx="16" fill="#fff5dc" stroke="#a86600" stroke-width="2"  />
+<text x="1590.0" y="659" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="21" font-weight="700" fill="#a86600" text-anchor="middle">验证失败／部分完成</text>
+<text x="1590.0" y="691" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#16283d" text-anchor="middle"><tspan x="1590.0" dy="0">只重排失败子目标</tspan><tspan x="1590.0" dy="25">必要时补偿或人工接管</tspan></text>
+<text x="50" y="1178" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans GB','Noto Sans CJK SC',sans-serif" font-size="14" font-weight="400" fill="#5b6b7d" text-anchor="start"><tspan x="50" dy="0">硬断言：取消后执行、重复副作用、越权、假完成任一单次即否决；模型补一句解释不能修复状态。</tspan><tspan x="50" dy="23">通过证据：同一 task_id 下的约束版本、审批、工具请求、外部真值、通知和 closed_at／close_reason 全部可重放。</tspan></text>
+</svg>
