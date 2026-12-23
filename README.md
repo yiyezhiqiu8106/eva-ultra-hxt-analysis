@@ -4,10 +4,12 @@
 
 ## 正式规划正文（当前版本）
 
-- **V7 正式规划图文视频版**：https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/formal.html
-- **V7 正式规划 Markdown**：[formal.md](formal.md)
+- **V7.1 技术架构版·图文视频版**：https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/formal-v7-1.html
+- **V7.1 技术架构版·Markdown**：[formal-v7-1.md](formal-v7-1.md)
+- **V7.0 正式规划图文视频版**：https://yiyezhiqiu8106.github.io/eva-ultra-hxt-analysis/formal.html
+- **V7.0 正式规划 Markdown**：[formal.md](formal.md)
 
-正式版将 V2 的现状不足、竞品证据、追赶与局部超越纳入完整论证链，并展开 H×T 行为体系、2027Q3 移动靶、四个核心场景、技术部署和正式验收门禁。
+V7.1 在 V7.0 完整产品规划基础上新增第九章：豆包／赛豆端云双擎与 Tesla／Grok Bot 公开架构解读、Eva 追赶＋超越总架构、四端部署和任务责任闭环时序，共五张可点击 SVG 架构图。V7.0 原页面与原文件保留。
 
 ## V2 历史讨论稿
 
