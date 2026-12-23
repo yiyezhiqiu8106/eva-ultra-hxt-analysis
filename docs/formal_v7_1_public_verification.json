@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-23",
+  "pages_commit": "f5d3b330b00220c0f22ff594a8ff4d23e8fd3236",
+  "all_passed": true,
+  "files": [
+    {
+      "file": "formal-v7-1.html",
+      "status": 200,
+      "remote_bytes": 70486,
+      "local_bytes": 70486,
+      "sha_match": true
+    },
+    {
+      "file": "formal-v7-1.md",
+      "status": 200,
+      "remote_bytes": 56433,
+      "local_bytes": 56433,
+      "sha_match": true
+    },
+    {
+      "file": "docs/formal_v7_1_validation.json",
+      "status": 200,
+      "remote_bytes": 8141,
+      "local_bytes": 8141,
+      "sha_match": true
+    },
+    {
+      "file": "docs/formal_v7_1_chrome_validation.json",
+      "status": 200,
+      "remote_bytes": 1894,
+      "local_bytes": 1894,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/01_doubao_aiva_public_architecture.png",
+      "status": 200,
+      "remote_bytes": 246377,
+      "local_bytes": 246377,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/01_doubao_aiva_public_architecture.svg",
+      "status": 200,
+      "remote_bytes": 9239,
+      "local_bytes": 9239,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/02_tesla_grok_public_architecture.png",
+      "status": 200,
+      "remote_bytes": 258414,
+      "local_bytes": 258414,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/02_tesla_grok_public_architecture.svg",
+      "status": 200,
+      "remote_bytes": 11102,
+      "local_bytes": 11102,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/03_eva_catchup_surpass_architecture.png",
+      "status": 200,
+      "remote_bytes": 402366,
+      "local_bytes": 402366,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/03_eva_catchup_surpass_architecture.svg",
+      "status": 200,
+      "remote_bytes": 16586,
+      "local_bytes": 16586,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/04_eva_four_endpoint_deployment.png",
+      "status": 200,
+      "remote_bytes": 295179,
+      "local_bytes": 295179,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/04_eva_four_endpoint_deployment.svg",
+      "status": 200,
+      "remote_bytes": 10935,
+      "local_bytes": 10935,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/05_eva_task_responsibility_sequence.png",
+      "status": 200,
+      "remote_bytes": 178023,
+      "local_bytes": 178023,
+      "sha_match": true
+    },
+    {
+      "file": "assets/architecture/05_eva_task_responsibility_sequence.svg",
+      "status": 200,
+      "remote_bytes": 12226,
+      "local_bytes": 12226,
+      "sha_match": true
+    }
+  ]
+}
