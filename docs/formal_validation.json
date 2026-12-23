@@ -1,0 +1,205 @@
+{
+  "artifact": "/Users/4310a/Desktop/HERMES沙箱工作区/01-WAM 工作/Eva_Ultra_V7_2027Q3_重构区/01_主报告与样章/Eva_Ultra_V7_正式规划正文_2027Q3_2026-12-23.md",
+  "html": "/Users/4310a/Desktop/HERMES沙箱工作区/01-WAM 工作/Eva_Ultra_V7_2027Q3_重构区/01_主报告与样章/Eva_Ultra_V7_正式规划正文_2027Q3_2026-12-23.html",
+  "date": "2026-12-23",
+  "passed": true,
+  "summary": {
+    "checks": 29,
+    "passed": 29,
+    "failed": 0,
+    "md_bytes": 38972,
+    "md_lines": 512,
+    "sha256": "83fa58d17e0f4f8e2baa5635899374da7c4e12c88670ce5b3ae94a19b466561f"
+  },
+  "checks": [
+    {
+      "check": "0—12章完整",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "H-A 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 6
+      }
+    },
+    {
+      "check": "H-B 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 7
+      }
+    },
+    {
+      "check": "H-C 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 6
+      }
+    },
+    {
+      "check": "H-D 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 7
+      }
+    },
+    {
+      "check": "H-E 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 5
+      }
+    },
+    {
+      "check": "H-F 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 7
+      }
+    },
+    {
+      "check": "T-A 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 5
+      }
+    },
+    {
+      "check": "T-B 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 7
+      }
+    },
+    {
+      "check": "T-C 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 7
+      }
+    },
+    {
+      "check": "T-D 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 9
+      }
+    },
+    {
+      "check": "T-E 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 8
+      }
+    },
+    {
+      "check": "T-F 在正文定义与验收中出现",
+      "passed": true,
+      "evidence": {
+        "occurrences": 8
+      }
+    },
+    {
+      "check": "核心场景：场景一：跨天、跨端长任务",
+      "passed": true,
+      "evidence": "场景一：跨天、跨端长任务"
+    },
+    {
+      "check": "核心场景：场景二：途中变更与动态重排",
+      "passed": true,
+      "evidence": "场景二：途中变更与动态重排"
+    },
+    {
+      "check": "核心场景：场景三：多人、多音区与权限冲突",
+      "passed": true,
+      "evidence": "场景三：多人、多音区与权限冲突"
+    },
+    {
+      "check": "核心场景：场景四：主动服务、拒绝与跨端抑制",
+      "passed": true,
+      "evidence": "场景四：主动服务、拒绝与跨端抑制"
+    },
+    {
+      "check": "Q01—Q48测试包连续完整",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "N01—N12新增责任链连续完整",
+      "passed": true,
+      "evidence": {
+        "missing": []
+      }
+    },
+    {
+      "check": "正文明确测试未执行",
+      "passed": true,
+      "evidence": "状态声明存在"
+    },
+    {
+      "check": "正文明确禁止旧分换算",
+      "passed": true,
+      "evidence": "两处口径存在"
+    },
+    {
+      "check": "正文明确竞品未知不等于不具备",
+      "passed": true,
+      "evidence": "移动靶与反例纪律存在"
+    },
+    {
+      "check": "正文图片与视频引用全部存在",
+      "passed": true,
+      "evidence": {
+        "reference_count": 8,
+        "missing": []
+      }
+    },
+    {
+      "check": "九份证据附件真实存在",
+      "passed": true,
+      "evidence": {
+        "count": 9,
+        "missing": []
+      }
+    },
+    {
+      "check": "HTML文件已生成",
+      "passed": true,
+      "evidence": {
+        "bytes": 49143
+      }
+    },
+    {
+      "check": "HTML含两段双格式视频",
+      "passed": true,
+      "evidence": {
+        "video": 2,
+        "webm": 2,
+        "mp4": 2
+      }
+    },
+    {
+      "check": "HTML含三张证据图",
+      "passed": true,
+      "evidence": {
+        "img": 3
+      }
+    },
+    {
+      "check": "HTML含移动端与打印样式",
+      "passed": true,
+      "evidence": "响应式与打印规则存在"
+    },
+    {
+      "check": "HTML无空媒体地址",
+      "passed": true,
+      "evidence": "无空src/poster"
+    }
+  ]
+}
