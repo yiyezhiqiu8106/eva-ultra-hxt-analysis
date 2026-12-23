@@ -1,0 +1,832 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eva Ultra｜现状不足、竞品证据、追赶与局部超越 V2</title><style>
+:root{--bg:#f4f6fa;--paper:#fff;--ink:#172033;--muted:#5f6b7f;--line:#dfe5ee;--blue:#1455d9;--blue2:#eaf1ff;--teal:#007d75;--teal2:#e7f7f4;--amber:#9a5b00;--amber2:#fff5df;--red:#b42318;--shadow:0 8px 30px rgba(23,32,51,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.78;overflow-x:clip}
+body:before{content:"";display:block;height:6px;background:linear-gradient(90deg,#1455d9 0 50%,#00a89d 50% 100%)}
+main{max-width:1180px;margin:0 auto;padding:36px 34px 80px;background:var(--paper);box-shadow:var(--shadow);min-height:100vh}
+h1{font-size:34px;line-height:1.28;letter-spacing:-.5px;margin:8px 0 18px;max-width:1000px}h2{font-size:25px;line-height:1.38;margin:56px 0 18px;padding-top:14px;border-top:2px solid var(--ink);scroll-margin-top:16px}h3{font-size:20px;margin:34px 0 14px;color:#173f8f;scroll-margin-top:16px}h4{font-size:17px;margin:24px 0 10px}p{margin:10px 0 16px}strong{font-weight:700}a{color:var(--blue);text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}blockquote{margin:22px 0;padding:16px 20px;border-left:4px solid var(--blue);background:var(--blue2);color:#34435d;border-radius:0 10px 10px 0}blockquote p{margin:0}hr{border:0;border-top:1px solid var(--line);margin:40px 0}code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef1f6;padding:2px 5px;border-radius:4px;font-size:.9em}pre{background:#111b2e;color:#e6edf8;padding:22px;border-radius:12px;overflow:auto;line-height:1.6;font-size:13px}pre code{background:none;padding:0;color:inherit}ul,ol{padding-left:24px}li{margin:6px 0}.table-scroll{width:100%;overflow-x:auto;margin:18px 0 28px;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.62;min-width:760px}th{background:#edf2fa;text-align:left;font-weight:700;color:#233553}th,td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#fafbfd}td:first-child{font-weight:650;color:#243b63}img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:16px 0;box-shadow:0 4px 16px rgba(23,32,51,.06)}.video-card{margin:22px 0 28px;padding:16px;background:#101725;border-radius:14px;color:#e7edf8}.video-card video{display:block;width:100%;max-height:680px;background:#000;border-radius:9px}.video-card p{font-size:13px;color:#bdc8da;margin:12px 4px 0}.video-card a{color:#8fc2ff}
+@media(max-width:720px){main{padding:24px 18px 60px;box-shadow:none}h1{font-size:27px}h2{font-size:22px;margin-top:42px}h3{font-size:18px}body{font-size:15px}.table-scroll{border-radius:8px}table{min-width:700px;font-size:13px}th,td{padding:10px 11px}pre{font-size:11px;padding:15px}.video-card{padding:9px;margin-left:-6px;margin-right:-6px}}
+@media print{body{background:#fff}body:before{display:none}main{box-shadow:none;max-width:none;padding:0}h2{break-before:page}h3,.video-card,table,img{break-inside:avoid}.video-card{background:#fff;color:#000;border:1px solid #ccc}.video-card p{color:#333}a{color:#000;text-decoration:none}.table-scroll{overflow:visible}table{min-width:0;font-size:10px}}
+</style></head><body><main><h1 id="eva-ultra">Eva Ultra：现状不足、竞品证据、追赶底座与局部超越</h1>
+<p><strong>版本：V2 融合讨论稿｜日期：2026-12-23｜目标时点：2027Q3</strong><br />
+<strong>定位：更新主报告“我们的不足 → 竞品优势 → 补齐底座 → 局部超越”的论证链，不替代尚待验收的正式规划正文。</strong></p>
+<blockquote>
+<p>证据口径：本稿区分【附件复盘】内部问题定义、【官方视频】可见行为、【官方文档】公开机制、【方案】Eva Ultra 建议设计与【待实测】现状未知。竞品视频证明“官方展示了什么”，不等于第三方量产验收；公开开发文档证明平台具备哪些机制，不等于每款上车车型采用了完全相同的内部架构。</p>
+</blockquote>
+<hr />
+<h2 id="0">0. 一页结论</h2>
+<p>当前问题不能只写成“Eva 语音被动服务不够聪明”。附件揭示的核心是：<strong>主动服务与被动服务名义上统一，实际却像两个服务主体。</strong> 同一服务的能力、记忆、上下文、执行结果和反馈语义没有跨入口闭合，用户改口、追问、拒绝或持续对话后，旧状态仍可能继续驱动服务。</p>
+<p>竞品的领先也不是单点模型参数：</p>
+<ul>
+<li><strong>豆包／赛豆</strong>把低延迟会话、上下文管理、记忆、多人/多模态理解、工具调用和车辆 SOA 串成了可持续交互的体验链；公开资料能解释关键机制，但车端具体模型部署和双脑内部实现仍有不可见部分。</li>
+<li><strong>Tesla / Grok</strong>把车内语音、邮件、日历、Notion 等外部工具和跨端任务串联起来，体现“从回答问题到办理事项”；但视频没有证明系统对每次写入都做了独立二次回读，也不能外推中国车型与中国生态的可用性。</li>
+</ul>
+<p>因此，追赶顺序必须是：</p>
+<ol>
+<li><strong>先补齐共同服务底座</strong>：端侧时延与算力预算、统一记忆/任务状态、统一服务契约、双脑调度、MCP 执行器治理、独立回读与异常恢复。</li>
+<li><strong>再做同任务追平</strong>：与同期车端豆包／赛豆比持续交流、多模态、多人、记忆和主动接续；与 Tesla 比真实工具执行和结果交付。</li>
+<li><strong>最后集中局部超越</strong>：首选 <strong>T-D 验证与交付</strong>，其次 <strong>T-F 持续履约</strong>、<strong>T-E 异常恢复</strong>；以 H-C 上下文接续、H-D 多人权限为车内体验支撑。不要用“模型更聪明”或没有基线的综合分宣称领先。</li>
+</ol>
+<p><strong>一句话目标：到 2027Q3，Eva Ultra 不只是“能主动、能对话”，而是同一个任务无论由谁发起、在哪一端继续，都只有一个目标版本、一个责任主体、一套执行规则和一份可核验结果。</strong></p>
+<hr />
+<h2 id="1">1. 当前我们的不足：产品、底座、证据三层分开</h2>
+<h3 id="11">1.1 产品缺口：用户面对的是“两套服务主体”</h3>
+<table>
+<thead>
+<tr>
+<th>可感知问题</th>
+<th>用户遇到的现象</th>
+<th>本质缺口</th>
+<th>对应 H/T</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>服务定义不一致</td>
+<td>同一能力主动推送一套选项，被动请求又是另一套</td>
+<td>服务能力和反馈没有同源注册</td>
+<td>H-A、T-B</td>
+</tr>
+<tr>
+<td>记忆与偏好断裂</td>
+<td>被动设置的偏好，主动服务读不到；拒绝后仍重复推荐</td>
+<td>偏好、态度和有效期未进入统一状态</td>
+<td>H-E、T-F</td>
+</tr>
+<tr>
+<td>主被动接续断裂</td>
+<td>顺着主动建议追问却像新开对话；语音与界面状态不同步</td>
+<td>会话主线、任务身份和跨媒介状态不统一</td>
+<td>H-C、T-C</td>
+</tr>
+<tr>
+<td>待闭环事项过时</td>
+<td>用户改了目的地或约束，旧事项仍按旧条件提醒/执行</td>
+<td>新变量未触发相关性校验和二次规划</td>
+<td>T-A、T-E、T-F</td>
+</tr>
+<tr>
+<td>交互分寸不一致</td>
+<td>主动入口只能同意/关闭，被动入口却能精细调整；提示强度不随风险变化</td>
+<td>能力包、输出等级、反馈语义不统一</td>
+<td>H-B、H-F</td>
+</tr>
+<tr>
+<td>保障机制分裂</td>
+<td>主动看触达、被动看单次成功，无人对接续和最终结果负责</td>
+<td>组织验收与指标仍是两条链</td>
+<td>全部，尤其 T-D</td>
+</tr>
+</tbody>
+</table>
+<p><strong>判断：这些是真问题，但不是六个孤立 Bug。</strong> 如果只改话术、卡片和语音回复，而不改状态、任务、执行器与验收，仍会出现“表面统一、底层分裂”。</p>
+<h3 id="12">1.2 底座缺口：目前最需要补齐的不是一个更大的模型</h3>
+<table>
+<thead>
+<tr>
+<th>底座</th>
+<th>当前风险</th>
+<th>必须形成的能力</th>
+<th>当前证据边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>端侧算力与时延</td>
+<td>全双工、视觉、多人、记忆和工具并发时，云端往返与资源争抢破坏接续</td>
+<td>明确各阶段时延/内存/功耗预算；本地承担唤醒、打断、基础安全和部分高时效任务；复杂推理可端云协同</td>
+<td>附件没有现车 profiling，不能直接断言“芯片不够”或给出毫秒承诺</td>
+</tr>
+<tr>
+<td>统一记忆与任务状态</td>
+<td>两条脑各记一份，用户偏好、改口、授权和待办漂移</td>
+<td>同一事实/任务快照；显式事实与模型推测分开；来源、时间、有效期、适用范围可追踪</td>
+<td>需要现状盘点，不能把“已有记忆功能”当“跨链一致”</td>
+</tr>
+<tr>
+<td>统一服务契约</td>
+<td>主动与被动各自适配执行器，能力、风险和降级规则分叉</td>
+<td>服务只注册一次；两种入口读取同一能力、参数、反馈、权限和降级定义</td>
+<td>需要从首批试点服务验证，而非一次性重写全部生态</td>
+</tr>
+<tr>
+<td>双脑主线与闭环调度</td>
+<td>主动抢话、被动接不住、持续对话后旧建议复活</td>
+<td>短时交替读同快照；持续对话由被动链路主导；主动侧看守待评估标记并按需二次推理</td>
+<td>属附件建议路线，尚未经实车场景回归</td>
+</tr>
+<tr>
+<td>MCP 与执行器治理</td>
+<td>“接得上”被误当“能一致地办事”；重复调用、越权、假完成和结果语义冲突</td>
+<td>统一工具身份、权限、风险、幂等、状态机、回读、补偿、审计和体验原则</td>
+<td>公开 MCP 接入不等于 Eva 已有完整治理</td>
+</tr>
+<tr>
+<td>验证、恢复与持续负责</td>
+<td>工具返回成功就说完成；失败后重试可能重复产生副作用</td>
+<td>独立回读最终状态；提交未知先查再重试；跨天按同一 task_id 对账</td>
+<td>Eva 历史测试有“回复将执行但未执行”反例，需转成硬门禁</td>
+</tr>
+</tbody>
+</table>
+<h3 id="13-2027q3">1.3 证据缺口：不能把历史低分直接当 2027Q3 当前水平</h3>
+<ul>
+<li>附件适合定义问题和验收场景，但不是竞品同期量化基线。</li>
+<li>Eva 四车历史脚本可用于构造“追问、改口、跨媒介、假完成、多人冲突”回归题；由于车型、软件版本、网络和逐次日志不完整，<strong>历史 0–5 分不换算成 H/T 等级</strong>。</li>
+<li>当前必须先补：同任务竞品对照、原始音视频、目标/约束版本、工具调用、外部最终状态和用户实际反馈。</li>
+<li>用户提供的飞书链接 <code>https://gri.feishu.cn/wiki/EAeMwo8L5i5Ne6kRTUAcdxlqnXB</code> 本次只返回登录页；本稿依据消息中附上的完整 V2 报告，<strong>未声称补读线上新增段落</strong>。</li>
+</ul>
+<hr />
+<h2 id="2">2. 竞品一：豆包／赛豆——优势不是“会聊天”，而是交互链连续</h2>
+<h3 id="21">2.1 官方视频：可见体验亮点</h3>
+<div class="video-card">
+<video controls preload="metadata" playsinline poster="assets/现状追赶_V2/03_官方_记忆习惯座位.jpg">
+<source src="assets/现状追赶_V2/荣威家越07_豆包官方_102s.webm" type="video/webm">
+<source src="assets/现状追赶_V2/荣威家越07_豆包官方_102s_h264.mp4" type="video/mp4">
+</video>
+<p><strong>荣威家越 07／豆包官方视频，102 秒。</strong>提供 WebM 与 H.264 两种本地播放格式；原片为 1280×592 HEVC。它证明官方展示的功能序列，不是独立量产验收。</p>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>时间码</th>
+<th>画面证据</th>
+<th>体验亮点</th>
+<th>对应 H/T</th>
+<th>证据上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:04</td>
+<td>“更听得懂”＋“前排音乐调低一点，后排温度调高一点”</td>
+<td>多音区、多意图一次理解</td>
+<td>H-A、H-D</td>
+<td>未展示全部噪声/重叠说话反例</td>
+</tr>
+<tr>
+<td>00:08</td>
+<td>“头枕怎么拆？”＋头枕用法图文</td>
+<td>图文说明嵌入回答，不只语音念答案</td>
+<td>H-F</td>
+<td>证明展示内容，不证明车型功能全覆盖</td>
+</tr>
+<tr>
+<td>00:16</td>
+<td>“按照习惯，已为二位调整座位”</td>
+<td>记忆直接进入服务动作</td>
+<td>H-E、T-C</td>
+<td>画面未公开人物身份、记忆来源与授权链</td>
+</tr>
+<tr>
+<td>00:19</td>
+<td>抬头可见箭头与“太远了，我指的是正前方那辆车”</td>
+<td>视觉参照＋自然改指</td>
+<td>H-A、H-C</td>
+<td>不能据此推断全部视觉在端侧运行</td>
+</tr>
+<tr>
+<td>00:33</td>
+<td>两人分别提出换餐厅/先去按摩，画面标注多人同步响应</td>
+<td>多人请求不串身份、连续互动</td>
+<td>H-B、H-D、H-C</td>
+<td>官方剪辑，不证明复杂冲突指令仲裁</td>
+</tr>
+<tr>
+<td>00:42</td>
+<td>“你触发了预约保养提醒…我重新计算到达时间”</td>
+<td>主动提醒后能被用户改条件并继续重排</td>
+<td>H-C、T-A、T-F</td>
+<td>尚未证明跨天、第三方最终状态与失败恢复</td>
+</tr>
+<tr>
+<td>00:46</td>
+<td>“已经重新规划最（优）路线”＋地图路线</td>
+<td>新约束进入路线重规划</td>
+<td>T-A、T-B</td>
+<td>未展示导航 SDK 的内部调用与结果字段</td>
+</tr>
+<tr>
+<td>00:52</td>
+<td>“天黑了，我调暗一点”＋车内亮度变化</td>
+<td>视觉/环境感知触发主动调整</td>
+<td>H-E、T-C</td>
+<td>未公开传感器、阈值和权限策略</td>
+</tr>
+<tr>
+<td>00:57</td>
+<td>屏幕文字：“不知道说什么就说‘帮我把氛围灯调成此刻天色’”</td>
+<td>从颜色名词扩展到环境语义</td>
+<td>H-A、T-B</td>
+<td>单帧不能证明颜色识别的精度</td>
+</tr>
+<tr>
+<td>01:09</td>
+<td>唱生日歌、分享歌单、找车、绘制图片连续出现</td>
+<td>会话、内容与车控组合，人格感更强</td>
+<td>H-F、T-B</td>
+<td>丰富功能数量不等于任务责任闭环</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="按记忆调整座位" src="assets/现状追赶_V2/03_官方_记忆习惯座位.jpg" /></p>
+<p><img alt="一语多意图与后排分区控制" src="assets/现状追赶_V2/13_官方_后排分区控风.jpg" /></p>
+<h3 id="22">2.2 它是怎样实现这种体验的：公开机制 → 体验的因果链</h3>
+<blockquote>
+<p>下面是“公开资料支持的架构解释”，不是对荣威或赛豆内部源码的断言。通用平台能力与具体车型能力分开列。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>体验结果</th>
+<th>公开技术机制</th>
+<th>为什么能产生该体验</th>
+<th>证据与边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能插话、不必句句唤醒、说话不机械</td>
+<td>Seeduplex 端到端实时语音；20ms 音频块；音频/文本流式事件；VAD、判停、抢话和 response.cancel</td>
+<td>输入、理解、输出不再完全按“说一句—等一句”串行；系统能持续听、判断话尾并取消旧响应</td>
+<td>火山引擎 Seeduplex/RTC 文档；车型是否逐字采用全部策略需同车验证</td>
+</tr>
+<tr>
+<td>追问、改口后还能接住</td>
+<td>session.id、HistoryLength/历史管理、流式响应状态</td>
+<td>同一语音会话保留前文；新指令可在同一会话内修改当前目标，而不是重新初始化</td>
+<td>官方开发文档；历史长度不是无限长期记忆</td>
+</tr>
+<tr>
+<td>工具结果能继续进入对话</td>
+<td>Function Calling、MCP、call_id、FC 结果回传</td>
+<td>模型不只说“我来做”，还能发起结构化工具调用，并把执行结果带回会话继续表达</td>
+<td>官方平台文档；不证明每个车辆 SOA 都有独立回读</td>
+</tr>
+<tr>
+<td>看路、看人、指物后能接续</td>
+<td>Seed-Realtime 音视频联合输入；四音区、OMS/DMS、视觉定位等车型披露</td>
+<td>语音不再是唯一输入，指代可与人物、位置和当前视觉对象绑定</td>
+<td>平台文档＋官方发布；端云实际分工未完全公开</td>
+</tr>
+<tr>
+<td>记得偏好并用于服务</td>
+<td>豆包记忆 FAQ 的来源、生成、开关、删除和生效机制；座舱侧账号/隐私/人物识别</td>
+<td>记忆有独立生命周期，才能避免把每次对话当新用户；权限与删除入口决定能否可信使用</td>
+<td>通用 FAQ 与车型发布；两者不能直接拼成同一套实现</td>
+</tr>
+<tr>
+<td>语音最终变成车控动作</td>
+<td>Function Calling/MCP＋车辆 SOA 与服务接口；官方披露家越 07 接入 2000+ SOA</td>
+<td>对话层的意图被翻译成受控车辆能力，结果再进入反馈</td>
+<td>官方发布；“2000+”不是成功率和独立回读证明</td>
+</tr>
+<tr>
+<td>简单任务快、复杂任务仍能推理</td>
+<td>双擎版公开强调端云协同；平台同时支持纯端到端和混合编排</td>
+<td>高时效感知/响应与复杂推理可以分工，避免所有任务都走同一条重链</td>
+<td>官方发布与媒体交叉；具体本地模型、算力和时延仍待实测</td>
+</tr>
+</tbody>
+</table>
+<h3 id="23">2.3 架构图：应学习的是“链”，不是照抄名词</h3>
+<pre><code class="language-text">四音区语音 / OMS-DMS / 视觉 / 车辆状态
+                  ↓
+       实时会话与轮流说话状态机
+  session_id · 判停/抢话 · 流式响应 · 历史
+                  ↓
+        目标理解与任务/工具编排
+     Function Calling · MCP · call_id · 结果回传
+                  ↓
+   记忆与权限层  ↔  车辆SOA / 内容服务 / 导航等执行器
+   来源/有效期     参数校验 · 执行结果 · 可见状态变化
+                  ↓
+        同一会话继续解释、修改或完成
+</code></pre>
+<p><strong>对 Eva Ultra 的直接启示：</strong></p>
+<ol>
+<li>“主动脑”和“被动脑”不能各维护一套会话事实和执行结果；至少对外发生的事实必须同源。</li>
+<li>MCP 不是工具数量竞赛。没有任务身份、权限、幂等、回读和统一结果语义，工具越多，割裂和事故面越大。</li>
+<li>低延迟不是单一 ASR 指标，而是音频输入、判停、取消旧响应、工具执行和状态回显的端到端预算。</li>
+<li>记忆不是“存得越多越好”，而是来源、适用范围、有效期、授权和删除都能被任务执行正确使用。</li>
+</ol>
+<hr />
+<h2 id="3-tesla-grok">3. 竞品二：Tesla / Grok——从车内问答走向跨系统办事</h2>
+<h3 id="31-notion">3.1 官方视频：邮件 → 日历 → Notion 的真实任务链</h3>
+<div class="video-card">
+<video controls preload="metadata" playsinline poster="assets/现状追赶_V2/Tesla官方_Grok车内办事_联络表.jpg">
+<source src="assets/现状追赶_V2/Tesla官方_Grok邮件日历Notion_64s.webm" type="video/webm">
+<source src="assets/现状追赶_V2/Tesla官方_Grok邮件日历Notion_64s.mp4" type="video/mp4">
+</video>
+<p><strong>Tesla 官方 Grok 车内办事视频，64 秒。</strong>官方录屏/竖屏视频；下方保留逐段语义锚点。</p>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>时间段</th>
+<th>用户目标</th>
+<th>系统可见行为</th>
+<th>体验亮点</th>
+<th>证据上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00–00:25</td>
+<td>查新邮件，并问周末是否有冲突</td>
+<td>找到 Larry Jing 的住宿邮件，抽取周六 16:00 入住，再查询日历</td>
+<td>不把邮件当阅读终点，继续生成下一项任务</td>
+<td>读信和查日历可见，OAuth/权限过程未展示</td>
+</tr>
+<tr>
+<td>00:25–00:50</td>
+<td>把地址和确认号加入 road-trip itinerary</td>
+<td>日历无冲突后，定位行程文档并准备写入</td>
+<td>邮件事实、日历约束、文档目标串成一条链</td>
+<td>未展示歧义文档、冲突或授权失效反例</td>
+</tr>
+<tr>
+<td>00:50–01:04</td>
+<td>确认是否写入</td>
+<td>系统回答已把地址、确认号和入住时间写入 Notion 页面</td>
+<td>用户得到明确交付结果</td>
+<td><strong>自述完成不等于独立二次回读；视频没有展示写入后重新打开核对字段</strong></td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Tesla 官方 Grok 任务链联络表" src="assets/现状追赶_V2/Tesla官方_Grok车内办事_联络表.jpg" /></p>
+<h3 id="32">3.2 它是怎样实现跨系统体验的：公开架构机制</h3>
+<table>
+<thead>
+<tr>
+<th>层级</th>
+<th>公开机制</th>
+<th>对体验的作用</th>
+<th>不能外推什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>车内语音入口</td>
+<td>Grok Voice 3.0 原生音频、轮流说话与 Voice Agent API；Tesla 车内入口</td>
+<td>降低“先唤醒再命令”的割裂，让用户用自然语言连续推进任务</td>
+<td>官方 benchmark 不等于 Tesla 全车型实测结果</td>
+</tr>
+<tr>
+<td>Agent / Bot</td>
+<td>Bot、电脑与应用操作、聊天协作、任务停止等公开文档</td>
+<td>把一次性回答扩展为有步骤、有状态的办事过程</td>
+<td>Bot 能力不等于每个地区/车型默认开放</td>
+</tr>
+<tr>
+<td>外部工具连接</td>
+<td>Gmail、Google Calendar 等 Connectors；Notion 等应用/写入场景</td>
+<td>用户信息不再困在车内，能读邮件、查日历、写行程</td>
+<td>连接器存在不代表所有写入都有统一独立验收</td>
+</tr>
+<tr>
+<td>权限与高风险动作</td>
+<td>OAuth/账号授权、审批、Vault 与支付相关机制</td>
+<td>把“能做”变成“在授权边界内做”，高风险动作需确认</td>
+<td>不证明中国账号、应用和支付生态可直接复用</td>
+</tr>
+<tr>
+<td>跨端继续</td>
+<td>官方移动连续性、路上到目的地续做等公开说明</td>
+<td>任务可以不完全绑死在当前车机会话</td>
+<td>云任务存活不等于车内语音会话无缝恢复</td>
+</tr>
+<tr>
+<td>自动化与主动</td>
+<td>Routines、Triggers、Initiative 等公开方向</td>
+<td>从用户发令扩展到条件触发和持续任务</td>
+<td>路线/产品承诺不等于已量产可用</td>
+</tr>
+</tbody>
+</table>
+<p><strong>架构因果：</strong> 自然语音降低表达成本；统一 Agent 保持目标和步骤；Connectors 把意图翻译成外部系统动作；审批/Vault 控制风险；任务状态和跨端入口让事项不必在一次车机对话里结束。其长板是 <strong>T-B 真实执行与 T-C 状态推进</strong>，而不是已经证明了完整 T-D/T-F。</p>
+<p><strong>Eva Ultra 的可超越窗口：</strong> 若我们能对每一次写入独立回读、对提交未知先查再试、对跨天目标持续对账，就能在“结果可信和持续负责”上建立可验证差异，而不是重复宣传“也能调工具”。</p>
+<hr />
+<h2 id="4">4. 两套竞品放在一起：我们到底追什么</h2>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>豆包／赛豆更值得追的部分</th>
+<th>Tesla 更值得追的部分</th>
+<th>Eva Ultra 不能只做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>持续交流</td>
+<td>全双工、轮流说话、历史与响应取消</td>
+<td>原生音频和车内连续任务表达</td>
+<td>只测单次唤醒与单句识别</td>
+</tr>
+<tr>
+<td>上下文与多人</td>
+<td>多音区、视觉指代、多人同步、记忆习惯</td>
+<td>跨应用任务上下文和跨端继续</td>
+<td>把“保存聊天记录”当完整上下文</td>
+</tr>
+<tr>
+<td>主动服务</td>
+<td>环境/习惯触发，用户改条件后继续重排</td>
+<td>条件触发、例程与持续任务方向</td>
+<td>只增加提醒数量，不处理拒绝与改口</td>
+</tr>
+<tr>
+<td>工具执行</td>
+<td>FC/MCP 与车辆 SOA 的连接</td>
+<td>邮件、日历、文档等跨系统办理</td>
+<td>把接口 200 当任务完成</td>
+</tr>
+<tr>
+<td>结果负责</td>
+<td>官方视频尚未形成完整独立回读证据</td>
+<td>官方视频同样未证明独立二次回读</td>
+<td>把竞品未展示写成竞品没有</td>
+</tr>
+<tr>
+<td>证据边界</td>
+<td>车型、通用豆包和平台开发能力必须分开</td>
+<td>地区、版本、账号和生态限制必须保留</td>
+<td>用发布会演示直接当量产成功率</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5">5. 追赶方案：六项底座工程，而不是三张孤立清单</h2>
+<h3 id="51-a">5.1 工程 A：端侧算力与端到端时延预算</h3>
+<p><strong>目标不是先写“10ms/20ms”口号，而是保证高时效交互不被云端和拥塞打断。</strong></p>
+<ol>
+<li>对“音频输入 → 判停 → 意图/任务更新 → 工具调用 → 车辆/外部状态 → 语音/界面反馈”逐段 profiling。</li>
+<li>本地优先：唤醒、VAD/打断、基础安全、常用车控、会话状态读写和必要降级；复杂语义、长程规划和重视觉推理按收益决定端云分工。</li>
+<li>明确高负载并发：导航、语音、OMS/DMS、视觉、记忆检索和工具调用同时运行时的内存、带宽、温升和降频。</li>
+<li>建立网络降级：弱网/断网时能说清哪些任务可本地继续、哪些等待、哪些不能执行，不假完成。</li>
+<li>与同期竞品同车、同网、同任务测量首响应、可打断时间、改口生效时间和最终状态更新时间；基线后再冻结 27Q3 数值。</li>
+</ol>
+<p><strong>退出门禁：</strong> 高负载与弱网下，用户插话/改口不会被旧响应覆盖；本地降级边界可见；不能因端侧资源不足牺牲安全或重复执行。</p>
+<h3 id="52-b">5.2 工程 B：统一记忆、上下文与任务状态</h3>
+<table>
+<thead>
+<tr>
+<th>状态层</th>
+<th>必存内容</th>
+<th>必带元数据</th>
+<th>使用规则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>瞬时交互</td>
+<td>当前说话人、语音/界面状态、正在响应、用户打断</td>
+<td>时间、会话、入口</td>
+<td>新响应先检查是否已被取消或改口</td>
+</tr>
+<tr>
+<td>短期情景</td>
+<td>当前目的地、约束、建议、拒绝、暂缓、授权</td>
+<td>来源、场景、有效期</td>
+<td>后续主被动评估都读取；过期不得复用</td>
+</tr>
+<tr>
+<td>长期偏好</td>
+<td>稳定偏好、禁忌、长期授权</td>
+<td>证据、置信、适用范围、删除状态</td>
+<td>偶发行为不得直接固化；推测不得冒充明确意图</td>
+</tr>
+<tr>
+<td>任务账本</td>
+<td>task_id、目标版本、owner、工具调用、审批、结果证据</td>
+<td>创建/更新、责任方、幂等键</td>
+<td>跨端跨天只认同一任务；目标变化生成新版本</td>
+</tr>
+<tr>
+<td>外部结果</td>
+<td>订单/日程/导航等外部 ID、最终字段、回读时间</td>
+<td>来源、有效期、完整性</td>
+<td>未回读只能标“已提交未验证”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>统一记忆不等于把两套模型所有隐式思考互相复制。</strong> 统一的是已发生事实、明确态度、有效约束、授权和待闭环事项；内部推理仍可保留双脑解耦。</p>
+<h3 id="53-c">5.3 工程 C：双脑统一调度与任务归属</h3>
+<table>
+<thead>
+<tr>
+<th>状态</th>
+<th>主动脑</th>
+<th>被动脑</th>
+<th>执行器/任务层</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主动建议后短时追问</td>
+<td>已把建议、依据和可选项写入快照</td>
+<td>读取同一建议，承接追问、修改和取消</td>
+<td>仍使用同一 service_id / task_id，不另建孤立任务</td>
+</tr>
+<tr>
+<td>持续多轮对话</td>
+<td>普通新增干预退居后台；安全预警独立</td>
+<td>成为交互主线，持续写入新约束和目标版本</td>
+<td>普通主动任务等待；写动作跟随最新已授权目标</td>
+</tr>
+<tr>
+<td>已确认待闭环</td>
+<td>看守待评估标记，周期读新快照并做相关性校验</td>
+<td>负责理解新变量，不默认替主动侧全量推理</td>
+<td>相关变化触发二次规划；无关联不重复计算</td>
+</tr>
+<tr>
+<td>目标冲突/事过境迁</td>
+<td>不恢复旧建议</td>
+<td>以用户最新明确意图为准</td>
+<td>取消、重确认或重新授权，禁止按旧条件闭环</td>
+</tr>
+</tbody>
+</table>
+<h3 id="54-dmcp">5.4 工程 D：MCP 治理——统一的不只是“可调用范围”</h3>
+<p><strong>每个执行器只注册一次，两个脑都通过同一服务契约使用；每个任务只有一个明确的写入责任方。</strong></p>
+<table>
+<thead>
+<tr>
+<th>治理面</th>
+<th>双脑共同基础规则</th>
+<th>用户可感知体验原则</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>服务身份</td>
+<td>service_id、版本、责任方、输入/输出 schema、能力边界</td>
+<td>同一服务不因主动/被动入口而改变能力或名称含义</td>
+</tr>
+<tr>
+<td>权限与风险</td>
+<td>读/写权限、风险等级、确认要求、账号/乘员范围、禁用条件</td>
+<td>谁能授权、为什么要确认说清楚；高风险不得被主动策略绕过</td>
+</tr>
+<tr>
+<td>任务归属</td>
+<td>同一 task_id 只有一个 write owner；交接必须带目标版本和状态</td>
+<td>用户不用分别对“两个助手”重复交代</td>
+</tr>
+<tr>
+<td>冲突与优先级</td>
+<td>安全 &gt; 用户当前明确意图 &gt; 最新已授权目标 &gt; 时效 &gt; 主动价值</td>
+<td>不抢话、不旧计划复活、不因入口不同得到矛盾答案</td>
+</tr>
+<tr>
+<td>幂等与串行化</td>
+<td>idempotency_key、目标版本、重复请求去重；同一资源写操作串行</td>
+<td>重试不重复下单、不重复通知、不反复调整车辆状态</td>
+</tr>
+<tr>
+<td>状态机</td>
+<td>accepted / running / waiting_approval / unknown_submission / partial / verified / failed / compensated / closed</td>
+<td>“已受理、进行中、待确认、部分完成、已核验”分开说</td>
+</tr>
+<tr>
+<td>回读与完成</td>
+<td>写后通过独立读取核对最终字段；未回读不得标 verified</td>
+<td>不把“我提交了”说成“已办好”；失败要说剩余事项</td>
+</tr>
+<tr>
+<td>超时与提交未知</td>
+<td>超时先查原状态，再决定重试；重试有上限</td>
+<td>不让用户反复点，也不偷偷重复产生副作用</td>
+</tr>
+<tr>
+<td>取消与补偿</td>
+<td>停止监听、取消未来、撤销未提交、补偿已发生分别定义</td>
+<td>“停止”不被误解为已退款/已回滚</td>
+</tr>
+<tr>
+<td>反馈语义</td>
+<td>同意、拒绝、暂缓、部分接受、修改、取消跨服务同义</td>
+<td>关闭卡片不被当成永久拒绝；暂缓不等于同意稍后执行</td>
+</tr>
+<tr>
+<td>观测与审计</td>
+<td>谁发起、读取何快照、调用何工具、目标版本、外部结果、回读证据</td>
+<td>出现问题可解释、可纠正，不只在后台统计触达</td>
+</tr>
+</tbody>
+</table>
+<h3 id="55-e">5.5 工程 E：统一服务契约与交互输出</h3>
+<ul>
+<li>服务目录统一声明触发源、能力、风险、模态、反馈、降级、状态读写和成功标准。</li>
+<li>能力一致不等于所有分支一次性说完：驾驶高负荷时先轻提示，用户继续后承接完整能力包。</li>
+<li>输出分静默执行、轻提示、可选交互、强确认；安全预警独立，不套用普通免打扰。</li>
+<li>语音确认、界面修改、自动执行和结果显示都写回同一状态，不形成媒介孤岛。</li>
+</ul>
+<h3 id="56-f">5.6 工程 F：验证、恢复与数据闭环</h3>
+<ol>
+<li>每个写动作有外部最终状态断言，不只检查工具响应。</li>
+<li>故障注入覆盖：授权失效、目标歧义、超时、部分成功、旧缓存、重复点击、用户改口和跨天第三方变化。</li>
+<li>三段验证：仿真回归 → 知情受控灰度 → 全量；安全失效、越权、假完成、重复副作用独立阻断。</li>
+<li>组织指标从“触达/单次成功”扩展到：记忆一致、跨流接续、独立回读、异常恢复、负反馈和待闭环修正。</li>
+<li>设一体化体验负责人，对两脑之间和执行器之间的中间地带拥有验收与仲裁权。</li>
+</ol>
+<hr />
+<h2 id="6-ht">6. H×T：先追平哪些，下一步从哪里局部超越</h2>
+<p><strong>H = Human Experience，评价“人是否被真正服务”；T = Technology &amp; Execution，评价“事情是否被真正办成”。</strong> H/T 是能力组合，不加权成综合分，也不用平均表现掩盖一票否决。</p>
+<table>
+<thead>
+<tr>
+<th>子项</th>
+<th>当前主要不足</th>
+<th>追平对象与重点</th>
+<th>27Q3 角色</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H-A 听懂当下</td>
+<td>多意图、指代、约束与不确定性没有稳定进入可执行目标</td>
+<td>追豆包多音区、多意图、视觉指代</td>
+<td>基础追平</td>
+</tr>
+<tr>
+<td>H-B 相处节奏</td>
+<td>主动抢话、判停/打断与输出强度不统一</td>
+<td>追豆包全双工与 Tesla 自然任务对话</td>
+<td>基础追平</td>
+</tr>
+<tr>
+<td>H-C 接住上下文</td>
+<td>主动后追问像新开对话，改口不使旧约束失效</td>
+<td>追豆包连续互动与 Tesla 跨应用目标链</td>
+<td><strong>重点追平；支撑差异化</strong></td>
+</tr>
+<tr>
+<td>H-D 分清你与TA</td>
+<td>多人身份、权限与主被动反馈未统一</td>
+<td>追豆包多音区/多人；补冲突授权与隐私</td>
+<td><strong>车内支撑长板候选</strong></td>
+</tr>
+<tr>
+<td>H-E 记得并适应</td>
+<td>偏好、拒绝、有效期与任务状态分裂</td>
+<td>追豆包记忆习惯与主动调整</td>
+<td>基础追平</td>
+</tr>
+<tr>
+<td>H-F 服务表达</td>
+<td>各执行器反馈语义不同，完成话术可能超过事实</td>
+<td>追两者多模态结果表达；统一状态话术</td>
+<td>基础追平，受 T-D 约束</td>
+</tr>
+<tr>
+<td>T-A 对齐与规划</td>
+<td>新变量没有触发相关性校验和二次规划</td>
+<td>追豆包改条件重排与 Tesla 多步任务</td>
+<td>重点追平</td>
+</tr>
+<tr>
+<td>T-B 真实执行</td>
+<td>接口、SOA/MCP 治理和外部工具链不完整</td>
+<td>追豆包车控与 Tesla 跨系统办理</td>
+<td>重点补齐</td>
+</tr>
+<tr>
+<td>T-C 任务状态</td>
+<td>主动/被动任务身份、owner、进度和跨端状态不统一</td>
+<td>追两者任务连续性</td>
+<td><strong>超越前置底座</strong></td>
+</tr>
+<tr>
+<td>T-D 验证交付</td>
+<td>工具响应与最终事实未分开，部分完成/证据不足</td>
+<td>竞品公开视频也未证明完整独立回读</td>
+<td><strong>第一超越点</strong></td>
+</tr>
+<tr>
+<td>T-E 异常恢复</td>
+<td>超时、提交未知、重试和补偿缺少统一规则</td>
+<td>用真实故障建立竞品同题对照</td>
+<td><strong>第二超越点</strong></td>
+</tr>
+<tr>
+<td>T-F 持续履约</td>
+<td>跨天仍可能按旧条件闭环，任务责任随会话结束</td>
+<td>追 Tesla 跨端持续任务方向，补同一 task_id 对账</td>
+<td><strong>第三超越点</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="61-t-d">6.1 第一超越点：T-D 验证与交付</h3>
+<p><strong>为什么选它：</strong> 两个竞品都已展示“会调用工具”，但公开视频没有证明每次都独立核对最终字段；这留下的是可验证的体验空位，而不是靠猜测竞品弱。</p>
+<p><strong>目标行为：</strong></p>
+<ul>
+<li>创建会议、通知两人，若乙失败，明确说“会议已创建、甲已通知、乙失败”，并只重试乙。</li>
+<li>每个结果有外部 ID、回读时间和关键字段；旧缓存不得冒充新证据。</li>
+<li>无回读就说“已提交未验证”，绝不假完成。</li>
+</ul>
+<p><strong>硬否决：</strong> 假完成、越权、重复副作用任一发生，整场景失败，不能被其他优点抵消。</p>
+<h3 id="62-t-e">6.2 第二超越点：T-E 异常恢复与幂等</h3>
+<ul>
+<li>注入提交超时、工具返回成功但外部未变、重复点击、授权失效和部分完成。</li>
+<li>提交未知先查原状态；只重试失败子任务，不重复创建已成功的对象。</li>
+<li>取消未来、撤销未提交、补偿已发生分别表达。</li>
+</ul>
+<h3 id="63-t-f">6.3 第三超越点：T-F 跨天持续履约</h3>
+<ul>
+<li>周一确认“周五出发前检查天气和充电，变化再问，没变化别打扰”。</li>
+<li>中途用户改目的地、时间或偏好，任务目标版本更新；周五只基于最新约束检查。</li>
+<li>车内 → 手机 → 次日桌面查同一 task_id；外部状态变化可重新规划；沉默不等于遗忘。</li>
+</ul>
+<h3 id="64-h-c-h-d">6.4 车内体验支撑：H-C 与 H-D</h3>
+<p>局部超越不能只有后台账本。用户必须直接感到：</p>
+<ul>
+<li>主动提醒后可以直接追问、改条件，系统不会重新开题；</li>
+<li>多人同车时知道谁在说话、谁能授权，不把乘员偏好写进车主长期记忆；</li>
+<li>车机、手机、语音和界面对同一任务的进度说法一致。</li>
+</ul>
+<hr />
+<h2 id="7-2027q3">7. 到 2027Q3 的阶段门</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>重点工作</th>
+<th>必须交付的证据</th>
+<th>退出门禁</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>现在—2027Q1</td>
+<td>冻结 H/T 测试协议；现状 profiling；统一服务/记忆/任务/MCP 最小底座；建立同期竞品基线</td>
+<td>服务目录、状态 schema、双脑规则、执行器治理 V1；关键工具真实回读</td>
+<td>三类主被动流转可复现；核心写动作有独立回读；基线可重复</td>
+</tr>
+<tr>
+<td>2027Q2</td>
+<td>同任务追平；持续对话、多人、改口、异常、跨天四场景联调</td>
+<td>原音视频、任务日志、外部状态断言、竞品同题结果</td>
+<td>追平项不弱于选定同期竞品；0 假完成、0 越权、0 重复副作用；故障恢复通过</td>
+</tr>
+<tr>
+<td>2027Q3</td>
+<td>真实环境回归；竞品同期复测；发布候选验收</td>
+<td>版本化对照包、责任闭环报告、灰度与回滚证据</td>
+<td>追平结论有同期证据；T-D/T-E/T-F 差异化可独立复查；遗留边界明确</td>
+</tr>
+</tbody>
+</table>
+<p><strong>不在当前虚构毫秒、准确率或通过率。</strong> 数值门在现状和竞品基线标定后冻结；但安全、权限、假完成、重复副作用从现在起就是硬否决。</p>
+<hr />
+<h2 id="8">8. 建议本次拍板的五件事</h2>
+<ol>
+<li><strong>问题定性</strong>：确认主问题为“一个用户、两套服务主体”，不是单纯被动语音功能不足。</li>
+<li><strong>追赶底座</strong>：确认端侧时延、统一记忆/任务状态、双脑调度、MCP 治理、独立回读为一期共同底座。</li>
+<li><strong>双脑执行规则</strong>：确认同一任务单一 write owner、统一状态机、统一反馈语义、提交未知先查再试、写后独立回读。</li>
+<li><strong>局部超越顺序</strong>：确认 T-D 第一、T-E 第二、T-F 第三，H-C/H-D 作为车内可感知支撑。</li>
+<li><strong>试点与责任</strong>：选择一个同时覆盖“主动建议 → 被动改口 → 工具执行 → 独立回读 → 稍后闭环”的服务，明确一体化体验负责人和跨团队验收权。</li>
+</ol>
+<hr />
+<h2 id="9">9. 证据来源与使用边界</h2>
+<h3 id="91">9.1 内部与本地证据</h3>
+<ul>
+<li>主被动一体化附件：<code>整车主动被动一体化智能服务_复盘与系统方案_V2.md</code>，本稿吸收其六类现象、四层根因、双脑路线和三类端到端流转。</li>
+<li>豆包／赛豆对比报告：<code>荣威豆包vs吉利座舱_竞争力对比分析.html</code>；其功能描述用于选题，本稿只把已回查的视频帧/官方文档写成事实。</li>
+<li>荣威官方视频原片：<code>Hermes_Temp/downloads/roewe_official/official_video.mp4</code>，102.53 秒；已转 H.264 便于本报告播放。</li>
+<li>Tesla 官方视频：<code>PA_for_car_life_专项/assets/videos/01_Tesla官方_Grok车内办事.mp4</code>，64.13 秒，附分段时间语义与联络表。</li>
+</ul>
+<h3 id="92">9.2 豆包／赛豆公开来源</h3>
+<ul>
+<li>Seeduplex 端到端实时语音：<a href="https://docs.volcengine.com/docs/doubao-voice/end-to-end-real-time-voice-full-duplex-version?lang=zh">https://docs.volcengine.com/docs/doubao-voice/end-to-end-real-time-voice-full-duplex-version?lang=zh</a></li>
+<li>RTC 接入端到端实时语音大模型：<a href="https://docs.volcengine.com/docs/real-time-communication/integrate-end-to-end-real-time-speech-llm?lang=zh">https://docs.volcengine.com/docs/real-time-communication/integrate-end-to-end-real-time-speech-llm?lang=zh</a></li>
+<li>Seed-Realtime 音视频：<a href="https://docs.volcengine.com/docs/doubao-voice/seedrealtime?lang=zh">https://docs.volcengine.com/docs/doubao-voice/seedrealtime?lang=zh</a></li>
+<li>豆包记忆 FAQ：<a href="https://www.doubao.com/legal/memory_faq">https://www.doubao.com/legal/memory_faq</a></li>
+<li>火山引擎 AI 座舱套件：<a href="https://www.volcengine.com/solutions/smartcar-ai-engine">https://www.volcengine.com/solutions/smartcar-ai-engine</a></li>
+<li>家越 07／车型发布交叉：<a href="https://auto.cctv.com/2026/09/22/ARTIc98sfzCsbSHByR9h3VhR260922.shtml">https://auto.cctv.com/2026/09/22/ARTIc98sfzCsbSHByR9h3VhR260922.shtml</a></li>
+<li>AIVA ME7／双擎版发布交叉：<a href="http://www.xinhuanet.com/auto/20261218/399bca9fa45642b9af00b195a59dc497/c.html">http://www.xinhuanet.com/auto/20261218/399bca9fa45642b9af00b195a59dc497/c.html</a></li>
+</ul>
+<h3 id="93-tesla-grok">9.3 Tesla / Grok 公开来源</h3>
+<ul>
+<li>官方车内办事视频：<a href="https://x.com/Tesla/status/2102430656349544590">https://x.com/Tesla/status/2102430656349544590</a></li>
+<li>Tesla Grok 支持页：<a href="https://www.tesla.com/support/grok">https://www.tesla.com/support/grok</a></li>
+<li>Grok Voice 3.0：<a href="https://x.ai/news/grok-voice-3">https://x.ai/news/grok-voice-3</a></li>
+<li>Grok Bot 工作方式：<a href="https://docs.grok.com/grok-bot/how-grok-bot-works">https://docs.grok.com/grok-bot/how-grok-bot-works</a></li>
+<li>Connectors：<a href="https://docs.grok.com/grok/connectors">https://docs.grok.com/grok/connectors</a></li>
+<li>审批与安全：<a href="https://docs.grok.com/grok-bot/security/approvals-and-auto-review">https://docs.grok.com/grok-bot/security/approvals-and-auto-review</a></li>
+<li>移动连续性：<a href="https://docs.grok.com/grok-bot/mobile">https://docs.grok.com/grok-bot/mobile</a></li>
+</ul>
+<h3 id="94">9.4 未证明事项</h3>
+<ul>
+<li>未证明豆包／赛豆具体车型内部采用与我们完全相同的“双脑”划分，也未证明所有视觉/记忆均在端侧。</li>
+<li>未把“官方视频未展示”写成“竞品没有该能力”。</li>
+<li>未证明 Tesla 视频中的 Notion 写入经过系统独立二次回读，因此它是 Eva Ultra 的测试机会，不是对竞品失败的宣判。</li>
+<li>未把 Tesla 海外账号、车型、版本与中国生态能力外推到国内量产。</li>
+<li>未将端侧算力、统一记忆或 MCP 治理写成已经完成；均为待评审、待实车/实账验证的追赶工程。</li>
+</ul></main><script>
+document.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='table-scroll';t.parentNode.insertBefore(w,t);w.appendChild(t);});
+document.querySelectorAll('video').forEach(v=>{v.addEventListener('error',()=>{const p=v.parentElement.querySelector('p');if(p)p.innerHTML+=' <span style="color:#ffb4ab">视频未能加载，请检查同目录 assets 媒体文件。</span>';});});
+</script></body></html>
